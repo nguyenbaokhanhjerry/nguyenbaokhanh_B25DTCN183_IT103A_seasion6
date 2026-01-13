@@ -1,0 +1,97 @@
+body {
+  background-color: #f0f9ff;
+}
+
+.tieuDe {
+  color: #0f766e;
+  text-align: center;
+  background-color: #ccfbf1;
+}
+.menu {
+  background-color: #e0f2fe;
+  text-align: center;
+}
+
+a {
+  color: #0369a1;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 18px;
+}
+
+.menu a:hover {
+  color: #ffffff;
+  background-color: #0284c7;
+}
+
+h2 {
+  color: #155e75;
+}
+
+.photo {
+  text-align: center;
+}
+.tieuDe2 {
+  background-color: #ffffff;
+}
+
+.stt:hover {
+  background-color: #dbeafe;
+  color: #1e40af;
+}
+
+.bang {
+  width: 100%;
+}
+
+.mauBang:hover {
+  background-color: #e0f2fe;
+}
+
+.duLieu {
+  background-color: #ffffff;
+}
+
+.duLieu form {
+  background-color: #f8fafc;
+  text-align: center;
+}
+
+.duLieu form label {
+  display: block;
+  color: #134e4a;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.duLieu form input,
+.duLieu form select,
+.duLieu textarea {
+  font-size: 18px;
+}
+
+.duLieu form input:focus,
+.duLieu form select:focus,
+.duLieu form textarea:focus {
+  background-color: #ecfeff;
+}
+
+.duLieu form textarea::placeholder {
+  color: #64748b;
+}
+
+.duLieu form input[type="submit"] {
+  background-color: #0ea5a4;
+  color: white;
+  font-weight: bold;
+}
+
+.duLieu form input[type="submit"]:hover {
+  background-color: #0f766e;
+}
+
+footer {
+  background-color: #0f766e;
+  color: #f0fdfa;
+  text-align: center;
+}
